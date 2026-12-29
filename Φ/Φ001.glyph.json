@@ -1,0 +1,15 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "Κ",
+  "definitions": {
+    "Κ": {
+      "kind": "expr",
+      "source": "(λ (ξ) (? (< ξ 0) 0 (? (< 1 ξ) 1 ξ)))",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "ViewerRank"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "Β",
+  "definitions": {
+    "Β": {
+      "kind": "expr",
+      "source": "(λ (ο ν μ σ) (? (= (+ ν σ) 0) (Κ μ) (Κ (÷ (+ (× ν (Κ ο)) (× σ (Κ μ))) (+ ν σ)))))",
+      "meta": {}
+    },
+    "Κ": {
+      "kind": "expr",
+      "source": "(λ (ξ) (? (< ξ 0) 0 (? (< 1 ξ) 1 ξ)))",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "ViewerRank"
+  }
+}
